@@ -1,9 +1,5 @@
 # Search Debug Mode: See Why Every Result Ranks
 
-*First entry — jcodemunch-mcp wiki*
-
----
-
 ## What
 
 When you search for a function or class in your codebase using `search_symbols`, you get a ranked list back. But until now, the ranking was a black box — you saw *what* ranked, not *why*.
