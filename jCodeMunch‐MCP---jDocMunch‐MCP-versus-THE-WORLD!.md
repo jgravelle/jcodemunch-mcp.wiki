@@ -1,5 +1,3 @@
-# jCodeMunch‐MCP + jDocMunch‐MCP versus THE WORLD!
-
 We put together a full, head-to-head comparison of jCodeMunch and jDocMunch against every major alternative in the MCP code-intelligence space.
 
 ## 👉 [Read the full comparison on our website →](https://j.gravelle.us/jCodeMunch/versus.php)
