@@ -2,7 +2,7 @@ We put together a full, head-to-head comparison of jCodeMunch and jDocMunch agai
 
 ## 👉 [Read the full comparison on our website →](https://j.gravelle.us/jCodeMunch/versus.php)
 
-The versus page covers **seven competitors** across every dimension that matters:
+The versus page covers **eight competitors** across every dimension that matters:
 
 | Competitor | Summary |
 |------------|---------|
@@ -13,6 +13,7 @@ The versus page covers **seven competitors** across every dimension that matters
 | **Pharaoh** | Graph-based, TypeScript + Python only, hosted backend required |
 | **GitNexus** | Genuine graph depth, but PolyForm NC license blocks commercial use |
 | **Serena** | LSP-backed semantics + editing; setup-heavy, Python 3.11 only |
+| **Context Mode** | Session output compression via hooks — complementary, not competing |
 
 ---
 
@@ -20,7 +21,7 @@ The versus page covers **seven competitors** across every dimension that matters
 
 Each head-to-head includes:
 
-- **Overview table** — 12 dimensions across all 7 competitors at a glance (frozen jCodeMunch column for easy scrolling)
+- **Overview table** — 12 dimensions across all 8 competitors at a glance (frozen jCodeMunch column for easy scrolling)
 - **Per-competitor deep-dive** — strengths, weaknesses, and where each tool genuinely wins
 - **Honest verdicts** — we acknowledge where competitors are ahead, not just where we win
 - **Token efficiency benchmarks** — real numbers from Express (58×), FastAPI (100×), and Gin (66×) production repos with [published methodology](https://github.com/jgravelle/jcodemunch-mcp/tree/main/benchmarks)
@@ -39,6 +40,7 @@ Each head-to-head includes:
 
 **Competitors worth knowing:**
 - Use **RTK** alongside jCodeMunch to compress terminal output (different waste stream)
+- Use **Context Mode** alongside jCodeMunch for session output compression — they cover complementary halves of the token budget (jCodeMunch: code reads; Context Mode: shell/log/web output)
 - **Serena** is the better choice when you need LSP-backed type-aware refactoring in a configured dev environment
 - **GitNexus** has deeper blast-radius / execution-flow analysis — but PolyForm NC blocks commercial use
 
