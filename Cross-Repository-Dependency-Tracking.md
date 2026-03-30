@@ -172,4 +172,4 @@ Cross-repository traversal extends jMRI's `ImportGraphProvider` interface to its
 
 ---
 
-_[jcodemunch-mcp on GitHub](https://github.com/jgravelle/jcodemunch-mcp) · 900+ stars_
+_[jcodemunch-mcp on GitHub](https://github.com/jgravelle/jcodemunch-mcp) · 1300+ stars_
