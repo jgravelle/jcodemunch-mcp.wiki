@@ -1,5 +1,7 @@
 *By J. Gravelle, GSF-credentialed Green Software Practitioner and maintainer of jCodeMunch-MCP. An independent practitioner contribution applying SCI for AI (Green Software Foundation, ratified December 2025) to the LLM-tooling layer, with production telemetry.*
 
+> **Short on time?** Start with [Token Reduction as an Energy-Efficiency Action](https://github.com/jgravelle/jcodemunch-mcp/wiki/Token-Reduction-as-an-Energy-Efficiency-Action) for the methodology and bounds in two minutes. This page is the full case study behind it.
+
 ---
 
 ## The headline
